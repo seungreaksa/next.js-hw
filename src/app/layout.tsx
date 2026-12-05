@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import NavbarComponent from "@/components/layout/navbar/NavbarComponent";
+import { NavbarComponent } from "@/components/layout/navbar/NavbarComponent";
 import { Suspense } from "react";
 import localFont from "next/font/local";
 
