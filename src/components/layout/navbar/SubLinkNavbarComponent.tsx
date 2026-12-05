@@ -1,4 +1,7 @@
-import { MenuItem } from "./NavbarComponent";
+type MenuItem = {
+  name: string;
+  url: string;
+};
 
 
 export default function SubLinkNavbarComponent() {

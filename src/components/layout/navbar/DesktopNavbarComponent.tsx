@@ -11,7 +11,11 @@ import {
 
 import Image from "next/image";
 import { menuList } from "@/lib/menu-list";
-import { MenuItem } from "./NavbarComponent";
+
+export type MenuItem = {
+  name: string;
+  url: string;
+};
 
 export default function DesktopNavbarComponent() {
   return (
@@ -53,4 +57,3 @@ export const renderMenuItem = (item: MenuItem) => {
     </NavigationMenuItem>
   );
 }
-

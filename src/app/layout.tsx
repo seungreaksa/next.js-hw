@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { NavbarComponent } from "@/components/layout/navbar/NavbarComponent";
+import NavbarComponent from "@/components/layout/navbar/NavbarComponent";
 import { Suspense } from "react";
 import localFont from "next/font/local";
+
+const Navbar = NavbarComponent as unknown as React.ComponentType;
 
 const googleSans = localFont({
   src: "../font/Google_Sans (2)/static/GoogleSans-MediumItalic.ttf",
@@ -35,7 +37,7 @@ export default function RootLayout(
       <body className="min-h-full flex flex-col">
        {/* call navbar component */}
        <Suspense fallback={<h1 className="text-9xl text-center">Loading...</h1>}>
-       <NavbarComponent/>
+       <Navbar/>
         {children} 
         {modal}
         {/* <footer className="bg-blue-500">Footer</footer> */}

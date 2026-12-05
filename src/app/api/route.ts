@@ -16,5 +16,3 @@ export function GET(req:NextRequest){
     }
   return NextResponse.json(cookies);
 }
-
-

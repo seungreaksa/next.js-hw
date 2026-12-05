@@ -17,7 +17,11 @@ import {
 import Image from "next/image";
 import { menuList } from "@/lib/menu-list";
 import Link from "next/link";
-import { MenuItem } from "./NavbarComponent";
+
+type MenuItem = {
+  name: string;
+  url: string;
+};
 
 export default function MobileNavbarComponent() {
   return (
